@@ -1,6 +1,6 @@
 # NYC Payroll Management System
 
-A comprehensive Payroll Management System leveraging the NYC Payroll dataset to facilitate efficient tracking, analysis, and reporting of employee salary and related information. Built with Flask and SQLite.
+A comprehensive Payroll Management System leveraging a NYC Payroll dataset to facilitate efficient tracking, analysis, and reporting of employee salary and related information. Built with Flask and SQLite.
 
 ## Features
 
@@ -44,3 +44,4 @@ To visualize the data in Tableau:
 1. Open Tableau.
 2. Connect to the `payroll.db` SQLite file in the project directory.
 3. See [Tableau Instructions](tableau_instructions.md) for more details.
+
