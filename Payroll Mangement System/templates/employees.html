@@ -1,0 +1,43 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="row">
+    <div class="col-md-12">
+        <h1>Employee Directory</h1>
+        <form class="d-flex mb-4" action="/employees" method="get">
+            <input class="form-control me-2" type="search" placeholder="Search by Name" name="search"
+                value="{{ search }}" aria-label="Search">
+            <button class="btn btn-outline-success" type="submit">Search</button>
+        </form>
+    </div>
+</div>
+
+<div class="table-responsive">
+    <table class="table table-striped table-hover">
+        <thead>
+            <tr>
+                <th>Fiscal Year</th>
+                <th>Agency</th>
+                <th>Last Name</th>
+                <th>First Name</th>
+                <th>Title</th>
+                <th>Base Salary</th>
+                <th>Work Location</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for employee in employees %}
+            <tr>
+                <td>{{ employee['fiscal_year'] }}</td>
+                <td>{{ employee['agency_name'] }}</td>
+                <td>{{ employee['last_name'] }}</td>
+                <td>{{ employee['first_name'] }}</td>
+                <td>{{ employee['title_description'] }}</td>
+                <td>${{ "{:,.2f}".format(employee['base_salary']) }}</td>
+                <td>{{ employee['work_location_borough'] }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+{% endblock %}

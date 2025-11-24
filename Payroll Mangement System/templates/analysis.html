@@ -1,0 +1,72 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="row">
+    <div class="col-md-12">
+        <h1 class="mb-4">Payroll Analysis</h1>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-md-6">
+        <div class="card mb-4">
+            <div class="card-header bg-primary text-white">
+                Top 5 Agencies by Total Payroll
+            </div>
+            <div class="card-body">
+                <table class="table table-sm">
+                    <thead>
+                        <tr>
+                            <th>Agency</th>
+                            <th class="text-end">Total Payroll</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for row in agency_payroll %}
+                        <tr>
+                            <td>{{ row['agency_name'] }}</td>
+                            <td class="text-end">${{ "{:,.2f}".format(row['total_payroll']) }}</td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6">
+        <div class="card mb-4">
+            <div class="card-header bg-danger text-white">
+                Top 5 Agencies by Overtime Paid
+            </div>
+            <div class="card-body">
+                <table class="table table-sm">
+                    <thead>
+                        <tr>
+                            <th>Agency</th>
+                            <th class="text-end">Total Overtime</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for row in ot_analysis %}
+                        <tr>
+                            <td>{{ row['agency_name'] }}</td>
+                            <td class="text-end">${{ "{:,.2f}".format(row['total_ot']) }}</td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row mt-4">
+    <div class="col-md-12">
+        <div class="alert alert-info">
+            <strong>Tableau Integration:</strong> To visualize this data in Tableau, connect to the SQLite database file
+            <code>payroll.db</code> located in the project root.
+        </div>
+    </div>
+</div>
+{% endblock %}
