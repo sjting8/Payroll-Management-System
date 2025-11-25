@@ -1,0 +1,4 @@
+id,fiscal_year,payroll_number,agency_name,last_name,first_name,mid_init,agency_start_date,work_location_borough,title_description,leave_status_as_of_july_31,base_salary,pay_basis,regular_hours,regular_gross_paid,ot_hours,total_ot_paid,total_other_pay
+1,2020,,TEST AGENCY A,Doe,John,,,,,,50000.0,,,,,1000.0,
+2,2020,,TEST AGENCY B,Smith,Jane,,,,,,60000.0,,,,,2000.0,
+3,2020,,TEST AGENCY A,Brown,Bob,,,,,,55000.0,,,,,500.0,
