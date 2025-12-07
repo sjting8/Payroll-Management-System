@@ -2,8 +2,6 @@
 
 A comprehensive Payroll Management System leveraging a NYC Payroll dataset to facilitate efficient tracking, analysis, and reporting of employee salary and related information. Built with Flask and SQLite.
 
-## Features
-
 - **Dashboard**: Real-time overview of total employees, total payroll, and average salary.
 - **Employee Directory**: Searchable interface to view and filter employee records.
 - **Payroll Analysis**: Pre-built reports for top agencies by payroll and overtime costs.
@@ -13,17 +11,6 @@ A comprehensive Payroll Management System leveraging a NYC Payroll dataset to fa
 
 - Python 3.x
 - pip (Python package manager)
-
-## Installation
-
-1. Navigate to the project directory:
-   ```bash
-   cd "c:/Users/sjtin/Documents/Projects/Payroll Mangement System"
-   ```
-2. Install the required dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
 
 ## Usage
 
